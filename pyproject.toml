@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "job-posting-email-extractor"
+version = "1.0.0"
+description = "Find the address to apply to in a job posting (text or HTML), skip no-reply/privacy/press addresses, and detect 'apply by e-mail' wording in 5 languages."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["job posting", "email extraction", "recruiter email", "job search", "spontaneous application", "candidature spontanée"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License",
+               "Topic :: Office/Business", "Natural Language :: English", "Natural Language :: French",
+               "Natural Language :: German", "Natural Language :: Dutch", "Natural Language :: Spanish"]
+
+[project.scripts]
+job-email-extractor = "job_email_extractor.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/maelon111/job-posting-email-extractor"
+"Offres avec l'e-mail du recruteur" = "https://jobspeeder.online/offres-email-recruteur"
+
+[tool.setuptools]
+packages = ["job_email_extractor"]
